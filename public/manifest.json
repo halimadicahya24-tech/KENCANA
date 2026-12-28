@@ -1,0 +1,47 @@
+{
+  "name": "ECO-SCAN Hub — Daur Ulang E-Waste Terpadu",
+  "short_name": "ECO-SCAN",
+  "description": "Satu aplikasi praktis untuk menyetor limbah elektronik kecil di kiosk box dan jemput barang elektronik besar ke rumah.",
+  "start_url": "/",
+  "id": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#1E8E3E",
+  "background_color": "#F8F9FA",
+  "categories": ["utilities", "productivity", "sustainability"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Setor di Kiosk Box",
+      "short_name": "Setor Kecil",
+      "description": "Buka QR akun untuk pairing dengan mesin kiosk box terdekat",
+      "url": "/?flow=kiosk"
+    },
+    {
+      "name": "Jemput Barang Besar",
+      "short_name": "Jemput Besar",
+      "description": "Mulai alur 3 langkah penjemputan kulkas, TV, atau AC",
+      "url": "/?flow=pickup"
+    }
+  ]
+}
